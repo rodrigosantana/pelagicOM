@@ -17,7 +17,7 @@ Description: Simulates a completely known operating truth for testing CPUE
     catches, companion species), plus observation processes and scenario data
     sets. Ships the ICCAT 1x1 grid with the membership of every ICCAT stock
     area. The 'BET_ICCAT' preset reproduces exactly the bigeye tuna operating
-    model of Experimento 02 (workshop tRFMO CPUE, 2026).
+    model of Experimento 02 (Japan tRFMO CPUE Workshop, 2026).
 License: GPL-3
 URL: https://rodrigosantana.github.io/pelagicOM/,
     https://github.com/rodrigosantana/pelagicOM
